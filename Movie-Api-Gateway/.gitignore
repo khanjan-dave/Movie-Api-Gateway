@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+
+# Environment variables
+.env
+
+# App settings
+appsettings.json
+appsettings.Development.json
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Rider/VS
+.vs/
+*.user
+
+# Logs
+*.log

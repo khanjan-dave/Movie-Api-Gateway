@@ -1,0 +1,6 @@
+@Movie_Api_Gateway_HostAddress = http://localhost:5227
+
+GET {{Movie_Api_Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
